@@ -5,7 +5,6 @@ const categoryNames={
   lamb:"Баранина",
   poultry:"Птица"
 };
-};
 const fmt=n=>new Intl.NumberFormat("ru-RU").format(n||0)+" ₽";
 let products=JSON.parse(localStorage.getItem("ecoProducts")||"null")||[];
 let orders=JSON.parse(localStorage.getItem("ecoOrders")||"[]");
