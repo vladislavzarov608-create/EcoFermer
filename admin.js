@@ -34,6 +34,7 @@ function renderProducts(){
 
       products = products.filter(p => String(p.id) !== String(b.dataset.delete));
       saveProducts();
+      window.refresh = refresh;
       refresh();
 
       alert('Товар успешно удалён из облачного каталога.');
