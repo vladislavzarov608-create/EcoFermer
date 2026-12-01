@@ -3,10 +3,8 @@ const categoryNames={
   beef:"Говядина",
   pork:"Свинина",
   lamb:"Баранина",
-  poultry:"Птица",
-  sausages:"Колбасные изделия",
-  cheese:"Сыры",
-  dairy:"Молочная продукция"
+  poultry:"Птица"
+};
 };
 const fmt=n=>new Intl.NumberFormat("ru-RU").format(n||0)+" ₽";
 let products=JSON.parse(localStorage.getItem("ecoProducts")||"null")||[];
