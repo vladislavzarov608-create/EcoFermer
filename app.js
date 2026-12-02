@@ -349,6 +349,32 @@ document.addEventListener("keydown", event => {
   }
 });
 // Конец информационных окон
+// Окно выбора способа связи
+const contactModalOverlay = $("#contactModalOverlay");
+function openContactModal() {
+  contactModalOverlay.classList.add("show");
+  contactModalOverlay.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+  $("#closeContact").focus();
+}
+function closeContactModal() {
+  contactModalOverlay.classList.remove("show");
+  contactModalOverlay.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+$("#openContact").addEventListener("click", openContactModal);
+$("#closeContact").addEventListener("click", closeContactModal);
+contactModalOverlay.addEventListener("click", event => {
+  if (event.target === contactModalOverlay) closeContactModal();
+});
+contactModalOverlay.querySelectorAll("[data-contact-platform]").forEach(button => {
+  button.addEventListener("click", () => {
+    toast("Ссылка на " + button.dataset.contactPlatform + " будет добавлена после подключения аккаунта.");
+  });
+});
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") closeContactModal();
+});
 $("#menuToggle").onclick=()=>$(".main-nav").classList.toggle("show");
 window.applyCloudImageMap = function(map) {
   products.forEach(product => {
