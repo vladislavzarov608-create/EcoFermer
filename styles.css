@@ -495,18 +495,30 @@
 .contact-option-icon {
   display: grid;
   place-items: center;
-  flex: 0 0 39px;
-  width: 39px;
-  height: 39px;
-  border-radius: 50%;
-  color: #fff;
-  font-size: 20px;
-  font-weight: 800;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: transparent;
 }
-.contact-option.whatsapp .contact-option-icon { background: #25a85a; }
-.contact-option.telegram .contact-option-icon { background: #229ed9; }
-.contact-option.max .contact-option-icon { background: #1687f8; }
-.contact-option.vk .contact-option-icon { background: #0077ff; font-size: 13px; letter-spacing: -.5px; }
+.contact-option-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.contact-option.whatsapp .contact-option-icon img,
+.contact-option.telegram .contact-option-icon img,
+.contact-option.vk .contact-option-icon img {
+  width: 36px;
+  height: 36px;
+}
+.contact-option.max .contact-option-icon img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+}
 .contact-option>span:nth-child(2) { display: flex; flex-direction: column; gap: 3px; }
 .contact-option strong { font-size: 12px; }
 .contact-option small { color: #898b82; font-size: 9px; font-weight: 500; }
