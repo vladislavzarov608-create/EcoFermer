@@ -372,30 +372,30 @@
 }
 
 
-/* Временное улучшение читаемости главной страницы */
+/* Улучшенная читаемость главной страницы */
 .hero-copy > p {
-  font-size: 15px;
-  line-height: 1.85;
+  font-size: 18px;
+  line-height: 1.8;
 }
 
 .benefit b {
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .benefit small {
-  font-size: 10px;
+  font-size: 12px;
 }
 
 @media (max-width: 700px) {
   .hero-copy > p {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .benefit b {
-    font-size: 12px;
+    font-size: 13px;
   }
 
   .benefit small {
-    font-size: 10px;
+    font-size: 11px;
   }
 }
