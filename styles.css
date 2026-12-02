@@ -418,3 +418,104 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Кнопка связи в шапке */
+.contact-trigger {
+  border: 1px solid var(--forest);
+  background: var(--forest);
+  color: #fff;
+  border-radius: 30px;
+  padding: 11px 17px;
+  font: 700 11px Manrope, sans-serif;
+  cursor: pointer;
+  transition: .2s;
+  white-space: nowrap;
+}
+.contact-trigger:hover { background: var(--forest2); transform: translateY(-1px); }
+
+/* Окно выбора мессенджера */
+.contact-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 35, 25, .72);
+}
+.contact-modal-overlay.show { display: flex; }
+.contact-modal {
+  position: relative;
+  width: min(100%, 470px);
+  background: #fff;
+  border: 2px solid var(--forest);
+  border-top: 7px solid var(--forest);
+  border-radius: 7px;
+  padding: 38px;
+  box-shadow: 0 24px 80px rgba(0,0,0,.3);
+  animation: infoModalAppear .25s ease;
+}
+.contact-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  border: 0;
+  background: transparent;
+  color: var(--forest);
+  font-size: 30px;
+  cursor: pointer;
+}
+.contact-modal h2 {
+  margin: 16px 0 8px;
+  color: var(--forest);
+  font: 600 30px "Playfair Display", Georgia, serif;
+}
+.contact-modal>p {
+  margin: 0 0 22px;
+  color: #73776e;
+  font-size: 11px;
+  line-height: 1.8;
+}
+.contact-options { display: grid; gap: 10px; }
+.contact-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e6e1d7;
+  border-radius: 5px;
+  background: #fbf9f4;
+  color: var(--forest);
+  text-align: left;
+  font-family: Manrope, sans-serif;
+}
+.contact-option-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 39px;
+  width: 39px;
+  height: 39px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+}
+.contact-option.whatsapp .contact-option-icon { background: #25a85a; }
+.contact-option.telegram .contact-option-icon { background: #229ed9; }
+.contact-option.max .contact-option-icon { background: #1687f8; }
+.contact-option>span:nth-child(2) { display: flex; flex-direction: column; gap: 3px; }
+.contact-option strong { font-size: 12px; }
+.contact-option small { color: #898b82; font-size: 9px; font-weight: 500; }
+.contact-option-arrow { margin-left: auto; color: #9a8065; font-size: 17px; }
+@media (max-width: 1000px) {
+  .header-actions { gap: 10px; }
+  .contact-trigger { padding: 10px 12px; }
+}
+@media (max-width: 700px) {
+  .contact-trigger { padding: 8px 11px; font-size: 10px; }
+  .contact-modal { padding: 32px 22px; }
+  .contact-modal h2 { font-size: 26px; }
+}
