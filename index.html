@@ -26,6 +26,7 @@
     <div class="header-actions">
       <a class="phone" href="tel:+79990000000">+7 (999) 000-00-00</a>
       <button class="cart-trigger" id="openCart" aria-label="Открыть корзину"><span class="bag-icon">♧</span><span>Корзина</span><b id="cartCount">0</b></button>
+      <button class="contact-trigger" id="openContact" type="button">Связаться с нами</button>
       <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
     </div>
   </header>
@@ -104,6 +105,27 @@
   </main>
 
   <footer class="footer"><a class="brand footer-brand" href="#"><span class="brand-mark">Ф</span><span class="brand-copy"><strong>ЭКОФЕРМЕР</strong><small>НАТУРАЛЬНЫЕ ПРОДУКТЫ ДЛЯ ВАШЕГО СТОЛА</small></span></a><span>© 2026 Экофермер</span><span>Информация и цены на сайте — демонстрационные</span></footer>
+<!-- Окно выбора способа связи -->
+<div class="contact-modal-overlay" id="contactModalOverlay" aria-hidden="true">
+  <section class="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <button class="contact-modal-close" id="closeContact" type="button" aria-label="Закрыть">×</button>
+    <div class="eyebrow"><span></span> ЭКОФЕРМЕР</div>
+    <h2 id="contactModalTitle">Связаться с нами</h2>
+    <p>Выберите удобный мессенджер — мы будем рады ответить на ваши вопросы.</p>
+    <div class="contact-options">
+      <button class="contact-option whatsapp" type="button" data-contact-platform="WhatsApp">
+        <span class="contact-option-icon">◉</span><span><strong>WhatsApp</strong><small>Ссылка появится после подключения аккаунта</small></span><span class="contact-option-arrow">↗</span>
+      </button>
+      <button class="contact-option telegram" type="button" data-contact-platform="Telegram">
+        <span class="contact-option-icon">➤</span><span><strong>Telegram</strong><small>Ссылка появится после подключения аккаунта</small></span><span class="contact-option-arrow">↗</span>
+      </button>
+      <button class="contact-option max" type="button" data-contact-platform="MAX">
+        <span class="contact-option-icon">✳</span><span><strong>MAX</strong><small>Ссылка появится после подключения аккаунта</small></span><span class="contact-option-arrow">↗</span>
+      </button>
+    </div>
+  </section>
+</div>
+<!-- Конец окна выбора способа связи -->
 <!-- Информационные окна Экофермер -->
 <div class="info-modal-overlay" id="infoModalOverlay">
   <section class="info-modal" id="infoModal" role="dialog" aria-modal="true">
