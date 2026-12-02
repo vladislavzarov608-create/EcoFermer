@@ -506,6 +506,7 @@
 .contact-option.whatsapp .contact-option-icon { background: #25a85a; }
 .contact-option.telegram .contact-option-icon { background: #229ed9; }
 .contact-option.max .contact-option-icon { background: #1687f8; }
+.contact-option.vk .contact-option-icon { background: #0077ff; font-size: 13px; letter-spacing: -.5px; }
 .contact-option>span:nth-child(2) { display: flex; flex-direction: column; gap: 3px; }
 .contact-option strong { font-size: 12px; }
 .contact-option small { color: #898b82; font-size: 9px; font-weight: 500; }
